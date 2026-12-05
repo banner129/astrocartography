@@ -115,6 +115,11 @@
       "text": "Compare with rising sign.",
       "linkText": "Rising Sign Calculator",
       "url": "/rising-sign-calculator"
+    },
+    {
+      "text": "Explore Ceres and nurturing asteroids in your birth chart.",
+      "linkText": "Asteroid Calculator",
+      "url": "/asteroid-calculator"
     }
   ]
 }

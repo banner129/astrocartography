@@ -1131,21 +1131,9 @@
     },
     "badges": [
       {
-        "title": "Launched on Fazier",
-        "url": "https://fazier.com/launches/annorasky.com",
-        "target": "_blank",
-        "dofollow": true
-      },
-      {
-        "title": "Featured AI Agent on AgentHunter",
-        "url": "https://www.agenthunter.io?utm_source=badge&utm_medium=embed&utm_campaign=Astrocartography",
-        "target": "_blank"
-      },
-      {
         "title": "Listed on ToolRain",
         "url": "https://toolrain.com/item/astrocartography-calculator",
-        "target": "_blank",
-        "dofollow": true
+        "target": "_blank"
       },
       {
         "title": "Astrocartography on Launchtory",
@@ -1156,7 +1144,6 @@
         "title": "Listed on Turbo0",
         "url": "https://turbo0.com/item/astrocartography-calculator",
         "target": "_blank",
-        "dofollow": true,
         "image": {
           "src": "https://img.turbo0.com/badge-listed-light.svg",
           "alt": "Listed on Turbo0",
@@ -1173,7 +1160,6 @@
         "title": "Featured on toolfame.com",
         "url": "https://toolfame.com/item/astrocarto",
         "target": "_blank",
-        "dofollow": true,
         "image": {
           "src": "https://toolfame.com/badge-light.svg",
           "alt": "Featured on toolfame.com",
@@ -1182,60 +1168,9 @@
         }
       },
       {
-        "title": "Featured on ShowMeBestAI",
-        "url": "https://showmebest.ai",
-        "target": "_blank",
-        "dofollow": true
-      },
-      {
-        "title": "Listed on Uno Directory",
-        "url": "https://uno.directory",
-        "target": "_blank"
-      },
-      {
         "title": "Featured on ufind.best",
         "url": "https://ufind.best/products/free-astrocartography-calculator-with-ai",
         "target": "_blank"
-      },
-      {
-        "title": "Featured on Twelve Tools",
-        "url": "https://twelve.tools",
-        "target": "_blank"
-      },
-      {
-        "title": "Verified on DANG!",
-        "url": "https://dang.ai",
-        "target": "_blank",
-        "dofollow": true
-      },
-      {
-        "title": "Featured on SimilarLabs",
-        "url": "https://similarlabs.com",
-        "target": "_blank"
-      },
-      {
-        "title": "Listed on Startup Fame",
-        "url": "https://startupfa.me",
-        "target": "_blank",
-        "dofollow": true
-      },
-      {
-        "title": "Featured on ToolPilot",
-        "url": "https://www.toolpilot.ai",
-        "target": "_blank",
-        "dofollow": true
-      },
-      {
-        "title": "AI Directories Badge",
-        "url": "https://www.aidirectori.es",
-        "target": "_blank",
-        "dofollow": true,
-        "image": {
-          "src": "https://cdn.aidirectori.es/ai-tools/badges/dark-mode.png",
-          "alt": "AI Directories Badge",
-          "width": 200,
-          "height": 54
-        }
       },
       {
         "title": "Featured on There's An AI For That",

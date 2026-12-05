@@ -223,6 +223,13 @@
         "url": "/",
         "target": "_self",
         "variant": "default"
+      },
+      {
+        "title": "Test a City Relocation Chart",
+        "icon": "RiPieChartLine",
+        "url": "/relocation-chart-calculator",
+        "target": "_self",
+        "variant": "outline"
       }
     ]
   }

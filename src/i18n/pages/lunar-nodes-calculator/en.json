@@ -101,6 +101,11 @@
       "text": "Only need your ascendant?",
       "linkText": "Rising Sign Calculator",
       "url": "/rising-sign-calculator"
+    },
+    {
+      "text": "Look deeper at major asteroids in your chart.",
+      "linkText": "Asteroid Calculator",
+      "url": "/asteroid-calculator"
     }
   ]
 }

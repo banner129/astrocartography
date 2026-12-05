@@ -210,6 +210,13 @@
         "url": "/",
         "target": "_self",
         "variant": "default"
+      },
+      {
+        "title": "Calculate Your Relocation Chart",
+        "icon": "RiPieChartLine",
+        "url": "/relocation-chart-calculator",
+        "target": "_self",
+        "variant": "outline"
       }
     ]
   }

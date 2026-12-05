@@ -344,7 +344,7 @@ export default function PlacementPage({ page, locale }: { page: PlacementPageCon
       </div>
 
       <div className="container max-w-4xl px-4 pb-12 lg:pb-16">
-        <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-center sm:gap-6">
+        <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6 sm:gap-y-2">
           {page.relatedLinks.map((item, index) => (
             <Link
               key={index}
