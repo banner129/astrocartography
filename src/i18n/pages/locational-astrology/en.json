@@ -68,6 +68,12 @@
             "url": "/astrocartography-lines",
             "icon": "RiRouteLine",
             "variant": "outline"
+          },
+          {
+            "title": "Astro Travel guide",
+            "url": "/astro-travel",
+            "icon": "RiFlightTakeoffLine",
+            "variant": "outline"
           }
         ]
       },

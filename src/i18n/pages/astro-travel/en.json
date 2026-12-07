@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "title": "Astro Travel: Free Astrology Travel Map | AstroCarto.org",
+    "description": "Generate your free astro travel chart on an interactive world map. Match Venus, Jupiter, Sun, and Moon lines to vacations, solo trips, and workations.",
+    "keywords": "astro travel, astro travel chart, astro travel free, astro travel map, astro travel astrocartography, astrology travel map, vacation astrocartography, best astrocartography lines for travel"
+  },
+  "heading": {
+    "title": "Astro Travel: Free Astrology Travel Chart & Destination Map"
+  },
+  "generatorNote": "Enter your birth date, exact birth time, and birthplace to generate your free astro travel chart powered by astronomy-engine. Scan global planetary lines for upcoming vacations, honeymoons, or workations—then inspect any shortlisted city in one click.",
+  "intentAnchor": {
+    "text": "Astro travel applies astrocartography to short trips, vacations, honeymoons, and extended workations rather than permanent moves. Generate your free interactive travel map below, see which planetary lines match the mood of your next getaway, and test specific destination cities before you book."
+  },
+  "guideHero": {
+    "badge": "Astro Travel Guide",
+    "overviewTitle": "Plan by Planetary Vibe",
+    "overviewEyebrow": "Travel overview",
+    "overviewItems": [
+      {
+        "label": "Best for",
+        "value": "Vacations, solo trips, honeymoons & workations"
+      },
+      {
+        "label": "Start with",
+        "value": "Birth date, exact time & birthplace"
+      },
+      {
+        "label": "Travel orb",
+        "value": "Often noticed within 200–300 miles of a line"
+      },
+      {
+        "label": "Next step",
+        "value": "Check shortlisted cities with a relocation chart"
+      }
+    ],
+    "actions": [
+      {
+        "title": "Generate Your Free Astro Travel Map",
+        "url": "#generator",
+        "icon": "RiFlightTakeoffLine"
+      },
+      {
+        "title": "Test One Destination City",
+        "url": "/relocation-chart-calculator",
+        "icon": "RiPieChartLine",
+        "variant": "secondary"
+      }
+    ]
+  },
+  "internalLinks": {
+    "items": [
+      {
+        "text": "Planning a romantic getaway or honeymoon?",
+        "linkText": "Venus Line Guide",
+        "url": "/venus-line-astrocartography"
+      },
+      {
+        "text": "Looking for luck, adventure, and expansion?",
+        "linkText": "Jupiter Line Guide",
+        "url": "/jupiter-line-astrocartography"
+      },
+      {
+        "text": "Already have one destination city picked?",
+        "linkText": "Relocation Chart Calculator",
+        "url": "/relocation-chart-calculator"
+      },
+      {
+        "text": "Considering a permanent move instead of a trip?",
+        "linkText": "Where to Live Guide",
+        "url": "/astrocartography-where-to-live"
+      }
+    ]
+  },
+  "methodTable": {
+    "title": "Best Astrocartography Lines for Travel by Trip Goal",
+    "description": "Short trips amplify the mood of a planetary line without requiring you to build a whole life there. Match your travel goal to the right planet-and-angle pair, and check the shadow side before booking.",
+    "columns": {
+      "method": "Trip Goal",
+      "question": "Best Lines & Angles",
+      "output": "Travel Vibe & Highlights",
+      "offered": "Watch-Out / Shadow Side"
+    },
+    "rows": [
+      {
+        "method": "Romance, Honeymoons & Aesthetic Escapes",
+        "question": "Venus DSC, Venus ASC, Venus IC",
+        "output": "Warm social chemistry, art, food, scenic beauty, and an easygoing romantic atmosphere—Venus DSC is famously nicknamed the honeymoon line.",
+        "offered": "Overspending on luxury or wearing rose-colored glasses if natal Venus has tense aspects."
+      },
+      {
+        "method": "Joyful Adventure, Luck & Solo Exploration",
+        "question": "Jupiter ASC, Jupiter DSC, Jupiter MC",
+        "output": "Optimism, welcoming locals, serendipitous encounters, cultural learning, and a sense that doors open easily while traveling.",
+        "offered": "Overpacking your itinerary or overindulging—pace yourself so abundance stays enjoyable."
+      },
+      {
+        "method": "Confidence, Recharge & Milestone Trips",
+        "question": "Sun ASC, Sun MC",
+        "output": "High vitality, feeling seen and energized, strong creative momentum, and memorable celebrations or personal breakthroughs.",
+        "offered": "Bright, outward-facing energy can feel intense if you actually wanted quiet anonymity."
+      },
+      {
+        "method": "Rest, Emotional Reset & Quiet Retreats",
+        "question": "Moon IC, Venus IC, Neptune IC",
+        "output": "Deep comfort, restorative sleep, nostalgic calm, and spiritual or seaside solitude ideal for decompressing after burnout.",
+        "offered": "Heightened sensitivity or low practical drive—great for rest, less ideal for packed sightseeing."
+      },
+      {
+        "method": "Workations, Networking & Creative Sprints",
+        "question": "Mercury MC, Mercury ASC, Sun MC",
+        "output": "Mental clarity, lively conversations, writing flow, smooth short-distance exploration, and productive remote work.",
+        "offered": "Restless nervous energy or screen fatigue if you forget to unplug in the evenings."
+      },
+      {
+        "method": "Deep Transformation or Structured Study",
+        "question": "Saturn, Pluto, or Mars Lines",
+        "output": "Focused discipline (Saturn), profound inner shifts (Pluto), or high-energy physical adventure (Mars) when approached intentionally.",
+        "offered": "Rarely feels like an effortless beach vacation; avoid these lines when you are already exhausted."
+      }
+    ]
+  },
+  "userPaths": {
+    "name": "user-paths",
+    "label": "Choose your travel workflow",
+    "title": "Two ways to plan a trip with astro travel",
+    "description": "Whether you are still spinning the globe for vacation ideas or deciding between two flight deals, start with the tool that fits your stage.",
+    "items": [
+      {
+        "title": "I want destination ideas across the world",
+        "description": "Run the free astro travel map on this page to scan which continents and cities cross your Venus, Jupiter, Sun, or Moon lines. Guest map sessions are free with a daily limit; signing in adds extra sessions, and optional AI city readings use credits.",
+        "icon": "RiEarthLine",
+        "buttons": [
+          {
+            "title": "Generate travel map",
+            "url": "#generator",
+            "icon": "RiMapLine"
+          },
+          {
+            "title": "Browse all planetary lines",
+            "url": "/astrocartography-lines",
+            "icon": "RiRouteLine",
+            "variant": "outline"
+          }
+        ]
+      },
+      {
+        "title": "I already picked 1–2 cities to compare",
+        "description": "Run a free single-city relocation chart for each destination to see which houses light up while you are there—and optionally check your transit chart for the travel dates themselves.",
+        "icon": "RiMapPinLine",
+        "buttons": [
+          {
+            "title": "Relocation chart calculator",
+            "url": "/relocation-chart-calculator",
+            "icon": "RiPieChartLine"
+          },
+          {
+            "title": "Check travel-date transits",
+            "url": "/transit-chart-calculator",
+            "icon": "RiCalendarLine",
+            "variant": "outline"
+          }
+        ]
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "How astro travel differs from permanent relocation",
+    "label": "Travel vs Relocation",
+    "description": "Most astrocartography articles assume you are packing boxes for a five-year move. Vacation and workation planning follows a different lens: you are sampling a planetary theme for days or weeks, which changes which lines feel rewarding and how tightly you need to read the map.",
+    "image": {
+      "src": "/imgs/features/planetary-lines-meaning-map.webp",
+      "alt": "Interactive astro travel chart showing planetary lines across the globe"
+    },
+    "items": [
+      {
+        "title": "Short visits let you test adventurous lines safely",
+        "description": "A Uranus line might feel too unpredictable for buying a house, yet unforgettable for a five-day creative trip or festival. Likewise, a Venus or Jupiter line shines immediately on a one-week holiday because you experience the bright surface mood without long-term domestic routine.",
+        "image": {
+          "src": "/imgs/features/astrocartography-relocation-planning.webp",
+          "alt": "Comparing planetary lines for short travel versus relocation"
+        }
+      },
+      {
+        "title": "Use a realistic 200–300 mile orb—plus a city check",
+        "description": "You do not have to land directly on a colored line to notice its themes. Astrologers typically treat planetary influence as strongest within 50–100 miles and still noticeable out to roughly 200–300 miles (320–480 km). Checking a single-city relocation chart also reveals which houses shift even when no major line passes straight through town.",
+        "image": {
+          "src": "/imgs/features/astrocartography-lines/astrocartography-lines-influence-distance.webp",
+          "alt": "Distance orb guide for reading nearby cities on an astro travel map"
+        }
+      },
+      {
+        "title": "Check the angle, not just the planet name",
+        "description": "Every line pairs a planet with one of four angles: ASC (how you feel and show up), DSC (who you meet and connect with), MC (visibility, inspiration, and workations), and IC (rest, comfort, and belonging). A Jupiter DSC trip favors social warmth and serendipitous companions, while a Jupiter IC trip feels cozy, restorative, and inward.",
+        "image": {
+          "src": "/imgs/features/astrocartography-lines/astrocartography-lines-angles.webp",
+          "alt": "Four chart angles ASC, DSC, MC, and IC explained for travel"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "example",
+    "title": "4-step astro travel example: comparing Lisbon, Kyoto, and Oaxaca",
+    "label": "Worked Example",
+    "description": "Suppose you have ten days off and want a restorative solo trip with great food, light socializing, and zero burnout. Here is how to use AstroCarto.org in under five minutes without overcomplicating it.",
+    "items": [
+      {
+        "title": "1. Pull your global travel map first",
+        "description": "Enter your exact birth date, birth time, and birthplace above. Scan which lines pass near Lisbon, Kyoto, and Oaxaca—note both the planet and the angle (ASC, DSC, MC, or IC).",
+        "icon": "RiMapLine"
+      },
+      {
+        "title": "2. Filter by the mood you actually want",
+        "description": "If Lisbon sits near a Venus DSC line (warm, social, aesthetic), Kyoto sits near a Moon IC line (quiet, reflective, restorative), and Oaxaca sits directly on a Mars-Saturn crossing (intense, physically demanding), you can immediately narrow down to Lisbon or Kyoto for a restful break.",
+        "icon": "RiCompassLine"
+      },
+      {
+        "title": "3. Run a relocation chart for your finalist",
+        "description": "Open the free Relocation Chart Calculator for Lisbon and Kyoto individually. Notice whether key planets move into lively angular houses (1st, 7th, 10th) or quieter restorative houses (4th, 9th, 12th) so the itinerary matches the city's tone.",
+        "icon": "RiPieChartLine"
+      },
+      {
+        "title": "4. Balance the chart with real travel logistics",
+        "description": "Check flight time, local season, budget, and safety alongside your map. Astro travel is a reflective creative compass for choosing between good real-world options—never a substitute for practical travel planning.",
+        "icon": "RiSuitcaseLine"
+      }
+    ]
+  },
+  "usage": {
+    "name": "limits",
+    "title": "Honest scope: what an astro travel chart can and cannot tell you",
+    "label": "Methodology & Limits",
+    "description": "AstroCarto.org computes planetary positions and geographic lines using astronomy-engine so you can inspect your travel map cleanly on desktop or mobile.",
+    "items": [
+      {
+        "title": "Birth time accuracy matters",
+        "description": "Because the four chart angles rotate roughly one degree every four minutes, an exact birth certificate time gives the sharpest city-level lines. If your time is approximate, focus on broad regional themes rather than exact mile distances.",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "Natal chart condition travels with you",
+        "description": "A planetary line activates how that planet already operates in your natal chart. If your natal Venus is tightly aspected by Saturn or Uranus, your Venus line trip will reflect that full personal signature rather than a generic textbook blurb.",
+        "icon": "RiStarLine"
+      },
+      {
+        "title": "Reflective guide, never a guarantee",
+        "description": "No astro travel line guarantees romance, luck, visa approval, or trouble-free flights, and no Saturn or Pluto line is cursed or unsafe. Always pair symbolic map insights with weather, travel advisories, health, and budget realities.",
+        "icon": "RiShieldCheckLine"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently asked questions about astro travel",
+    "description": "Practical answers for using astrocartography to plan vacations, solo trips, and workations.",
+    "items": [
+      {
+        "title": "What is astro travel?",
+        "description": "Astro travel (astrocartography travel) is the practice of using your personal astrocartography map and relocation chart to choose vacation, retreat, honeymoon, or workation destinations based on where your natal planets were angular at birth."
+      },
+      {
+        "title": "Can you actually feel a planetary line on a short 3-to-7 day trip?",
+        "description": "Many travelers report noticing shifts in mood, social ease, energy, or inspiration even on a long weekend or week-long visit—especially within 200 miles of a strong Sun, Moon, Venus, or Jupiter line. Short trips tend to highlight the surface vibe of a line rather than slow, structural life changes."
+      },
+      {
+        "title": "Which astrocartography lines are best for solo travel?",
+        "description": "Jupiter ASC and Jupiter DSC lines are popular for solo travelers seeking welcoming people, cultural expansion, and optimistic flow. Sun ASC lines boost self-confidence and visibility, while Venus ASC or Venus DSC lines favor aesthetic enjoyment and friendly social connections."
+      },
+      {
+        "title": "Should I avoid Saturn, Mars, or Pluto lines on vacation?",
+        "description": "Not necessarily, as long as your trip matches their tone. Saturn lines suit structured study, solo retreats, or historical immersion; Mars lines suit active hiking or sports trips. However, if your main goal is effortless relaxation and recovery from burnout, Venus, Jupiter, Moon IC, or Sun lines usually feel far lighter."
+      },
+      {
+        "title": "What is the difference between an astro travel map and a relocation chart?",
+        "description": "Your astro travel map scans the whole globe at once to show where planetary lines run, making it ideal for picking candidate destinations. A relocation chart zooms into one specific city to show how your Ascendant, Midheaven, and twelve houses shift while you are there."
+      },
+      {
+        "title": "What if I do not know my exact birth time?",
+        "description": "You can still generate a broad map to learn how planetary lines work, though exact Ascendant, Descendant, Midheaven, and IC line locations shift noticeably with birth time. Check your birth certificate or family records before relying on city-level distances."
+      },
+      {
+        "title": "Is the AstroCarto.org astro travel chart free to use?",
+        "description": "Yes. You can generate your interactive astro travel map and run single-city relocation charts for free on AstroCarto.org with no sign-up required. Guest sessions include a daily limit, signing in unlocks additional sessions, and optional deeper AI city reports use credits shown clearly upfront."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Map Your Next Trip in Seconds",
+    "description": "Generate your free astro travel map above to scan Venus, Jupiter, Sun, and Moon lines worldwide, then compare shortlisted cities with our free Relocation Chart Calculator.",
+    "buttons": [
+      {
+        "title": "Generate Free Astro Travel Map",
+        "icon": "RiFlightTakeoffLine",
+        "url": "#generator",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "Compare One City Relocation Chart",
+        "icon": "RiPieChartLine",
+        "url": "/relocation-chart-calculator",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "schemaLabels": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Astro Travel"
+  }
+}

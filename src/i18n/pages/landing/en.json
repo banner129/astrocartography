@@ -1114,6 +1114,11 @@
               "target": "_self"
             },
             {
+              "title": "Astro Travel",
+              "url": "/astro-travel",
+              "target": "_self"
+            },
+            {
               "title": "Contact Us",
               "url": "/contact",
               "target": "_self"

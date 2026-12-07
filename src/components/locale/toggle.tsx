@@ -34,12 +34,18 @@ export default function ({ isIcon = false }: { isIcon?: boolean }) {
         currentPath = currentPath.replace(new RegExp(`^/(${localePrefixes})`), '') || '/';
       }
       
+      const normalizedPath = currentPath.replace(/\/+$/, "") || "/";
+      const enOnlyPaths = new Set(["/astro-travel"]);
+
       // 构建目标 URL
       // 如果目标语言是默认语言（en），且 localePrefix 是 "as-needed"，则不需要前缀
       let targetUrl = '';
       if (value === 'en') {
         // 默认语言：直接使用路径，不需要语言前缀
         targetUrl = currentPath === '/' ? '/' : currentPath;
+      } else if (enOnlyPaths.has(normalizedPath)) {
+        // 纯英文单页切换其他语言时平滑回落到对应语种首页，避免 404
+        targetUrl = `/${value}/`;
       } else {
         // 其他语言：添加语言前缀
         targetUrl = currentPath === '/' ? `/${value}/` : `/${value}${currentPath}`;

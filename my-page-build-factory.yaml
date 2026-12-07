@@ -304,6 +304,18 @@ content_inventory:
       locale: "en"
       topic_cluster: "relocation astrology"
       differentiation_notes: "Decision workflow for where-to-live intent; distinct from the generic calculator, astrocartography lines hub, and relocation chart calculator."
+    - path: "/astro-travel"
+      primary_keyword: "astro travel"
+      secondary_keywords:
+        - "astro travel chart"
+        - "astro travel free"
+        - "astro travel map"
+        - "astro travel astrocartography"
+        - "astrology travel map"
+      page_type: "feature-landing"
+      locale: "en"
+      topic_cluster: "relocation astrology"
+      differentiation_notes: "English-only short-trip, vacation, honeymoon, and workation astrocartography guide with embedded interactive map generator. Distinct from /astrocartography-where-to-live (permanent move), /locational-astrology (methods), and /relocation-chart-calculator (one-city house wheel)."
     - path: "/planetary-positions-today"
       primary_keyword: "planetary positions today"
       secondary_keywords:
