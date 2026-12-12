@@ -96,6 +96,11 @@
       "text": "Generate your free astrocartography chart on the world map.",
       "linkText": "Free Astrocartography Chart & Map",
       "url": "/"
+    },
+    {
+      "text": "Explore your North Node and South Node growth axis.",
+      "linkText": "Lunar Nodes Calculator",
+      "url": "/lunar-nodes-calculator"
     }
   ]
 }

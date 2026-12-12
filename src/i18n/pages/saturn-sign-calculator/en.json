@@ -239,6 +239,11 @@
       "text": "Need the full chart with every planet?",
       "linkText": "Birth Chart Generator",
       "url": "/tools/birth-chart-generator"
+    },
+    {
+      "text": "Compare Saturn lessons with your North and South Node axis.",
+      "linkText": "Lunar Nodes Calculator",
+      "url": "/lunar-nodes-calculator"
     }
   ]
 }

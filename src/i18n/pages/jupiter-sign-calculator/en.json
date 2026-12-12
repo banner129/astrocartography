@@ -257,6 +257,11 @@
       "text": "Need the full chart with every planet?",
       "linkText": "Birth Chart Generator",
       "url": "/tools/birth-chart-generator"
+    },
+    {
+      "text": "Pair Jupiter expansion with your North Node growth path.",
+      "linkText": "Lunar Nodes Calculator",
+      "url": "/lunar-nodes-calculator"
     }
   ]
 }

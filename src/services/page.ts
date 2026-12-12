@@ -149,6 +149,10 @@ export async function getAstroTravelPage(locale: string): Promise<CalculatorPage
   return (await getPage("astro-travel", locale)) as CalculatorPage;
 }
 
+export async function getHomeLinePage(locale: string): Promise<CalculatorPage> {
+  return (await getPage("home-line-astrocartography", locale)) as CalculatorPage;
+}
+
 export async function getPage(
   name: string,
   locale: string

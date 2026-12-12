@@ -74,6 +74,12 @@
             "url": "/astro-travel",
             "icon": "RiFlightTakeoffLine",
             "variant": "outline"
+          },
+          {
+            "title": "Home Line guide",
+            "url": "/home-line-astrocartography",
+            "icon": "RiHomeHeartLine",
+            "variant": "outline"
           }
         ]
       },

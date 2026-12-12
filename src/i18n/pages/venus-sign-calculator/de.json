@@ -81,6 +81,11 @@
       "text": "Brauchst du das ganze Horoskop?",
       "linkText": "Geburtshoroskop-Generator",
       "url": "/tools/birth-chart-generator"
+    },
+    {
+      "text": "Sonnenzeichen und Element direkt nach Geburtsdatum prüfen.",
+      "linkText": "Sternzeichen-Rechner",
+      "url": "/zodiac-calculator"
     }
   ]
 }

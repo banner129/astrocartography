@@ -28,6 +28,7 @@ analytics:
     - https://astrocarto.org/de/chart/natal-chart/
     - https://astrocarto.org/midheaven-calculator/
     - https://astrocarto.org/it/planetary-positions-today/
+    - https://astrocarto.org/chiron-placement-calculator/
 
   ga4:
     property_id: "513310501"
@@ -316,6 +317,18 @@ content_inventory:
       locale: "en"
       topic_cluster: "relocation astrology"
       differentiation_notes: "English-only short-trip, vacation, honeymoon, and workation astrocartography guide with embedded interactive map generator. Distinct from /astrocartography-where-to-live (permanent move), /locational-astrology (methods), and /relocation-chart-calculator (one-city house wheel)."
+    - path: "/home-line-astrocartography"
+      primary_keyword: "home line astrology"
+      secondary_keywords:
+        - "home line astrocartography"
+        - "where is my home line"
+        - "how to find your home line astrology"
+        - "IC line astrocartography"
+        - "home line test"
+      page_type: "feature-landing"
+      locale: "en"
+      topic_cluster: "relocation astrology"
+      differentiation_notes: "English-only IC (Imum Coeli) home line guide and interactive world map comparing Moon, Venus, Sun, Jupiter, and outer-planet IC lines. Distinct from /astrocartography-where-to-live (full multi-factor relocation), /posts/moon-ic-line-astrocartography (single Moon IC article), and /astro-travel (short trips)."
     - path: "/planetary-positions-today"
       primary_keyword: "planetary positions today"
       secondary_keywords:

@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "title": "Home Line Astrology: Find Your IC Line Map | AstroCarto.org",
+    "description": "Find your home line in astrocartography for free. Generate your interactive IC line map, compare Moon, Venus, Sun, and Jupiter IC lines, and test cities.",
+    "keywords": "home line astrology, home line astrocartography, where is my home line, how to find your home line astrology, IC line astrocartography, home line test, best home line in astrocartography, imum coeli line"
+  },
+  "heading": {
+    "title": "Home Line Astrology: Find Your IC Line & Most Grounding Cities"
+  },
+  "generatorNote": "Enter your birth date, exact birth time, and birthplace to generate your free interactive astrocartography map powered by astronomy-engine. Look for the IC (Imum Coeli) lines across the globe to spot your personal home lines, then inspect any shortlisted city.",
+  "intentAnchor": {
+    "text": "In astrocartography, your \"home line\" refers to any planetary IC (Imum Coeli) line—the angle tied to roots, emotional safety, family, and private life. Generate your free interactive map below to locate your Moon IC, Venus IC, Sun IC, and Jupiter IC lines, and compare which cities feel most like home."
+  },
+  "guideHero": {
+    "badge": "Home Line & IC Guide",
+    "overviewTitle": "Find Where You Feel Grounded",
+    "overviewEyebrow": "Home line overview",
+    "overviewItems": [
+      {
+        "label": "Core angle",
+        "value": "IC (Imum Coeli / 4th-house roots & belonging)"
+      },
+      {
+        "label": "Start with",
+        "value": "Birth date, exact time & birthplace"
+      },
+      {
+        "label": "Influence orb",
+        "value": "Strongest within 100–300 miles of an IC line"
+      },
+      {
+        "label": "Next step",
+        "value": "Check your 4th house in a relocation chart"
+      }
+    ],
+    "actions": [
+      {
+        "title": "Find Your Free Home Line Map",
+        "url": "#generator",
+        "icon": "RiHomeHeartLine"
+      },
+      {
+        "title": "Check One City's 4th House",
+        "url": "/relocation-chart-calculator",
+        "icon": "RiPieChartLine",
+        "variant": "secondary"
+      }
+    ]
+  },
+  "internalLinks": {
+    "items": [
+      {
+        "text": "Want a deep dive into the classic Moon IC line?",
+        "linkText": "Moon IC Line Guide",
+        "url": "/posts/moon-ic-line-astrocartography"
+      },
+      {
+        "text": "Weighing career, love, and lifestyle together?",
+        "linkText": "Where to Live Guide",
+        "url": "/astrocartography-where-to-live"
+      },
+      {
+        "text": "Already have a city in mind to settle down?",
+        "linkText": "Relocation Chart Calculator",
+        "url": "/relocation-chart-calculator"
+      },
+      {
+        "text": "Planning a short trip instead of a home base?",
+        "linkText": "Astro Travel Guide",
+        "url": "/astro-travel"
+      }
+    ]
+  },
+  "methodTable": {
+    "title": "Compare Every Planetary Home Line (IC Lines in Astrocartography)",
+    "description": "Every planet has an IC line on your astrocartography map, and each creates a distinct style of domestic life. Compare what kind of \"home\" you actually want before choosing a city.",
+    "columns": {
+      "method": "Home Line (IC)",
+      "question": "Core Home Theme",
+      "output": "What Living There Often Feels Like",
+      "offered": "Watch-Out / Balance Point"
+    },
+    "rows": [
+      {
+        "method": "Moon IC Line",
+        "question": "Emotional belonging & nesting",
+        "output": "Deep familiarity, strong intuition, nurturing routines, and a feeling of coming home to yourself. Often the first line people check when searching for emotional roots.",
+        "offered": "Heightened sensitivity or nostalgia; home mood can mirror your inner emotional weather closely."
+      },
+      {
+        "method": "Venus IC Line",
+        "question": "Comfort, beauty & domestic harmony",
+        "output": "Aesthetic living spaces, warm hospitality, gentle everyday pleasure, creative peace, and an inviting home environment for partners or friends.",
+        "offered": "Comfort can make it easy to stay cozy and postpone big outward career pushes."
+      },
+      {
+        "method": "Jupiter IC Line",
+        "question": "Abundance, spaciousness & family growth",
+        "output": "Generous living quarters, optimistic domestic life, supportive community roots, and room to host, study, or build a spacious personal sanctuary.",
+        "offered": "Watch lifestyle creep or overcommitting to a bigger home budget than you need."
+      },
+      {
+        "method": "Sun IC Line",
+        "question": "Inner vitality & authentic roots",
+        "output": "Pride in your home base, creative recharging behind closed doors, strong sense of personal identity, and building a legacy from a private foundation.",
+        "offered": "Less focused on external spotlight than a Sun MC line—great for recharging, quieter for fame."
+      },
+      {
+        "method": "Mercury IC Line",
+        "question": "Home studio, reading & lively conversation",
+        "output": "Ideal for remote work, writing from home, neighborhood cafés, lifelong learning, and staying mentally stimulated in your daily environment.",
+        "offered": "Busy mind at home; intentional evening wind-down routines help keep rest restorative."
+      },
+      {
+        "method": "Saturn, Mars, Uranus, Neptune or Pluto IC",
+        "question": "Structure, independence or deep renewal",
+        "output": "Saturn IC supports long-term property stability and discipline; Mars IC fuels DIY projects; Uranus/Neptune/Pluto IC bring unconventional living, spiritual retreat, or deep family-pattern renewal.",
+        "offered": "Rarely feels effortlessly soft—best chosen intentionally when you want structure, solitude, or inner rebuilding."
+      }
+    ]
+  },
+  "userPaths": {
+    "name": "user-paths",
+    "label": "Choose your home-line workflow",
+    "title": "Two ways to run a home line test on AstroCarto.org",
+    "description": "Start globally if you are open to discovering new regions, or zoom straight into a city you already love to inspect its relocated 4th house.",
+    "items": [
+      {
+        "title": "I want to find where my IC lines run worldwide",
+        "description": "Use the free map generator on this page to trace your Moon IC, Venus IC, Jupiter IC, and Sun IC lines across continents. Guest sessions are free with a daily limit; signing in adds more sessions, and optional AI city readings use credits.",
+        "icon": "RiEarthLine",
+        "buttons": [
+          {
+            "title": "Find my home line map",
+            "url": "#generator",
+            "icon": "RiMapLine"
+          },
+          {
+            "title": "Read the Moon IC line deep dive",
+            "url": "/posts/moon-ic-line-astrocartography",
+            "icon": "RiRouteLine",
+            "variant": "outline"
+          }
+        ]
+      },
+      {
+        "title": "I already have 1–2 cities in mind for home",
+        "description": "Even if no major IC line crosses a city directly, moving changes your 4th house cusp and planets near the IC. Run a free single-city relocation chart to see how domestic life shifts in each finalist.",
+        "icon": "RiMapPinLine",
+        "buttons": [
+          {
+            "title": "Relocation chart calculator",
+            "url": "/relocation-chart-calculator",
+            "icon": "RiPieChartLine"
+          },
+          {
+            "title": "Compare cities for where to live",
+            "url": "/astrocartography-where-to-live",
+            "icon": "RiCompassLine",
+            "variant": "outline"
+          }
+        ]
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "What makes a line a \"home line\" in astrocartography?",
+    "label": "IC Line Mechanics",
+    "description": "Every planet creates four lines on an astrocartography map: ASC (identity), DSC (relationships), MC (career and public role), and IC (Imum Coeli—home, roots, and private peace). Understanding the IC angle helps you tell true belonging apart from career buzz or vacation excitement.",
+    "image": {
+      "src": "/imgs/features/planetary-lines-meaning-map.webp",
+      "alt": "Astrocartography map showing IC home lines across continents"
+    },
+    "items": [
+      {
+        "title": "The IC marks the bottom of the sky—your private foundation",
+        "description": "Astronomically, an IC line traces every location on Earth where a planet sat at the Imum Coeli (the lower meridian, opposing the Midheaven) at the exact moment you were born. Symbolically, it governs your 4th house: where you exhale, nest, recharge, and build emotional security.",
+        "image": {
+          "src": "/imgs/features/astrocartography-lines/astrocartography-lines-angles.webp",
+          "alt": "Chart angles ASC, DSC, MC, and IC explained for home lines"
+        }
+      },
+      {
+        "title": "Why you have more than one home line",
+        "description": "Many beginners assume they only have a single home line. In reality, you have an IC line for every planet in your chart. Moon IC, Venus IC, Jupiter IC, and Sun IC are the classic supportive home lines, while your natal 4th-house ruler's lines often feel surprisingly familiar too.",
+        "image": {
+          "src": "/imgs/features/astrocartography-relocation-planning.webp",
+          "alt": "Comparing multiple planetary IC lines when choosing a home base"
+        }
+      },
+      {
+        "title": "How close to an IC line do you need to live?",
+        "description": "Most relocation astrologers read an IC line as strongest within 50–100 miles and still noticeable out to roughly 200–300 miles (320–480 km). Because IC lines run north-south along a meridian of longitude, nearby cities at similar longitudes often share the same grounding undertone.",
+        "image": {
+          "src": "/imgs/features/astrocartography-lines/astrocartography-lines-influence-distance.webp",
+          "alt": "Influence orb guide for measuring distance from a home line"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "example",
+    "title": "4-step home line example: comparing Portland, Valencia, and Edinburgh",
+    "label": "Worked Example",
+    "description": "Suppose you work remotely and want a calm, grounding city to put down roots for the next three years. Here is a practical way to compare three finalists without overcomplicating the chart.",
+    "items": [
+      {
+        "title": "1. Trace your supportive IC lines first",
+        "description": "Generate your free map above with your exact birth time. Highlight your Moon IC, Venus IC, Jupiter IC, and Sun IC lines, and note which regions fall within 200–300 miles.",
+        "icon": "RiMapLine"
+      },
+      {
+        "title": "2. Compare the domestic tone of each finalist",
+        "description": "If Valencia sits near your Venus IC line (aesthetic comfort, warm daily rhythm), Portland sits near your Moon IC line (emotional depth, cozy nesting), and Edinburgh sits directly on a Saturn IC line (quiet discipline, serious long-term focus), you immediately see how daily home life differs across the three.",
+        "icon": "RiCompassLine"
+      },
+      {
+        "title": "3. Verify each city's relocated 4th house",
+        "description": "Open the free Relocation Chart Calculator for your top two cities. Check which sign lands on the 4th-house cusp and whether supportive planets move into the 4th, 1st, or 10th house—confirming that home comfort also fits your work and social needs.",
+        "icon": "RiPieChartLine"
+      },
+      {
+        "title": "4. Ground the decision in real-world livability",
+        "description": "Weigh housing costs, climate, community, residency rules, and healthcare alongside your IC lines. Home line astrology is a reflective lens for clarifying what kind of home feels nourishing—never a substitute for practical relocation research.",
+        "icon": "RiHomeHeartLine"
+      }
+    ]
+  },
+  "usage": {
+    "name": "limits",
+    "title": "Honest scope: reading your home line accurately",
+    "label": "Methodology & Limits",
+    "description": "AstroCarto.org calculates planetary positions and meridian IC lines with astronomy-engine so you can inspect your home lines clearly on desktop or mobile.",
+    "items": [
+      {
+        "title": "Exact birth time is essential for IC lines",
+        "description": "Because the IC meridian shifts roughly one degree of longitude every four minutes of birth time, even a 15–20 minute error can move a home line by hundreds of miles. Verify your birth time before making city-level comparisons.",
+        "icon": "RiTimeLine"
+      },
+      {
+        "title": "Your natal planet condition sets the tone",
+        "description": "Living on a Moon IC or Venus IC line activates how that planet already functions in your birth chart. Supportive natal aspects tend to feel smoother, while tense aspects can highlight personal growth themes around home and boundaries.",
+        "icon": "RiStarLine"
+      },
+      {
+        "title": "Reflective compass, never a guarantee",
+        "description": "No IC line guarantees effortless happiness, housing luck, or visa approval, and no Saturn or Pluto IC line is cursed. Pair symbolic astrocartography insights with real visits, budget checks, and local logistics.",
+        "icon": "RiShieldCheckLine"
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently asked questions about home line astrology",
+    "description": "Clear answers on finding, comparing, and interpreting IC home lines on your astrocartography map.",
+    "items": [
+      {
+        "title": "What is a home line in astrology?",
+        "description": "In astrocartography, a home line is a planetary IC (Imum Coeli) line—the meridian where a planet sat at the bottom of the sky at your birth. IC lines connect to the 4th house of home, roots, emotional security, and private life."
+      },
+      {
+        "title": "How do I find my home line on an astrocartography map?",
+        "description": "Enter your birth date, exact birth time, and birthplace into the free map generator above. Once your world map loads, look for lines labeled IC—especially Moon IC, Venus IC, Jupiter IC, and Sun IC—to see which regions highlight home and belonging."
+      },
+      {
+        "title": "Is the Moon IC line always the best home line?",
+        "description": "Moon IC is the most famous home line because the Moon naturally rules emotional comfort and nesting, but it is not automatically the best choice for everyone. If you want aesthetic calm and social warmth, Venus IC may fit better; if you want spaciousness and optimism, Jupiter IC often shines."
+      },
+      {
+        "title": "What is the difference between a Venus IC line and a Moon IC line?",
+        "description": "A Moon IC line emphasizes emotional familiarity, intuition, privacy, and deep inner roots. A Venus IC line emphasizes beauty, comfort, harmony, art, and an inviting home atmosphere—often feeling a bit lighter and more aesthetic day to day."
+      },
+      {
+        "title": "What if no IC line passes through the city I want to live in?",
+        "description": "You do not need to live directly on an IC line to feel at home. Check whether an IC line runs within 200–300 miles, and run a free single-city Relocation Chart Calculator to see which sign rules your relocated 4th house and whether supportive planets sit near the bottom of your chart."
+      },
+      {
+        "title": "Can a Saturn or Pluto IC line ever make a good home?",
+        "description": "Yes, depending on your life stage. Saturn IC lines can support long-term property ownership, quiet discipline, and maturity, though they can feel serious or solitary. Pluto IC lines often coincide with deep personal rebuilding and transforming old family patterns. They simply feel more intense than Venus or Jupiter IC."
+      },
+      {
+        "title": "Is the AstroCarto.org home line map free to use?",
+        "description": "Yes. You can generate your interactive astrocartography map to find all of your IC home lines and run single-city relocation charts for free on AstroCarto.org with no sign-up required. Guest sessions have a daily limit, signing in adds more sessions, and optional AI city readings use credits shown clearly upfront."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Find Your Home Line in Seconds",
+    "description": "Generate your free interactive map above to trace your Moon IC, Venus IC, Sun IC, and Jupiter IC lines worldwide, then verify any shortlisted city with our Relocation Chart Calculator.",
+    "buttons": [
+      {
+        "title": "Generate Free Home Line Map",
+        "icon": "RiHomeHeartLine",
+        "url": "#generator",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "Check One City Relocation Chart",
+        "icon": "RiPieChartLine",
+        "url": "/relocation-chart-calculator",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ]
+  },
+  "schemaLabels": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Home Line Astrology"
+  }
+}

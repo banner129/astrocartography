@@ -76,6 +76,11 @@
       "text": "Nur den Aszendenten berechnen?",
       "linkText": "Aszendent-Rechner",
       "url": "/rising-sign-calculator"
+    },
+    {
+      "text": "Grundlagen zu Sternzeichen, Element und Qualität berechnen.",
+      "linkText": "Sternzeichen-Rechner",
+      "url": "/zodiac-calculator"
     }
   ]
 }
